@@ -55,9 +55,9 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import androidx.navigation.navigation
 import ru.pnzgu.cookbook.ui.theme.CookBookTheme
-import ru.pnzgu.cookbook.ui.theme.AppUiState
-import ru.pnzgu.cookbook.ui.theme.RecipesViewModel
-import ru.pnzgu.cookbook.ui.theme.UiEvent
+import ru.pnzgu.cookbook.ui.theme.viewmodels.AppUiState
+import ru.pnzgu.cookbook.ui.theme.viewmodels.RecipesViewModel
+import ru.pnzgu.cookbook.ui.theme.viewmodels.UiEvent
 import ru.pnzgu.cookbook.ui.theme.common.ErrorNotifier
 import ru.pnzgu.cookbook.ui.theme.common.LocalErrorNotifier
 import ru.pnzgu.cookbook.ui.theme.common.LocalPlaceholderNotifier
@@ -181,7 +181,7 @@ fun CookBookApp(viewModel: RecipesViewModel = viewModel()) {
     val inHome = !inFavorites
 
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
-    
+
     CompositionLocalProvider(
         LocalPlaceholderNotifier provides notifier,
         LocalErrorNotifier provides errorNotifier
