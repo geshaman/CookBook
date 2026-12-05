@@ -1,4 +1,6 @@
-package ru.pnzgu.cookbook.data
+package ru.pnzgu.cookbook.data.repository
+
+import ru.pnzgu.cookbook.data.Recipe
 
 interface RecipeRepository {
     suspend fun getRecipes(): List<Recipe>
